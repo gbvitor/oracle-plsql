@@ -7908,7 +7908,7 @@
    "titulo": "Changelog",
    "resumo": "Mudanças relevantes do repositório e do oradiag. Os identificadores de versão do oradiag são independentes de tags/releases do repositório.",
    "secoes": [
-    "Não publicado — candidata à primeira release consolidada"
+    "v1.0.0-rc.1 — 2026-11-29 (pré-release)"
    ],
    "links": [
     "CONTINUIDADE.md",
@@ -8011,6 +8011,7 @@
     "Licença"
    ],
    "links": [
+    ".github/PARECER_RELEASE.md",
     ".github/SECURITY.md",
     "00-ambiente/README.md",
     "01-fundamentos/README.md",

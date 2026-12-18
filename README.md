@@ -73,7 +73,11 @@ O laboratório automatizado utiliza Oracle XE 21c e Oracle AI Database Free 26ai
 
 ## Estado da validação
 
-Referência de CI funcional com contagens verificadas: [execução #35](https://github.com/gbvitor/Oracle-PLSQL/actions/runs/46294364636), commit `8bb1eed`, Oracle 21c XE e 26ai Free. Cada banco avaliou 245 unidades SQL (229 automáticas e 16 manuais), sem falhas; 30 testes unitários do executor, 58 unitários do oradiag e 17 integrações em cada banco. Validações funcionais #36–38 também aprovadas. A contagem não significa execução de toda funcionalidade (há guardas de versão). A evolução e os limites estão no [changelog](CHANGELOG.md). O 19c permanece alvo documental.
+Versão vigente: [**v1.0.0-rc.1**](https://github.com/gbvitor/oracle-plsql/releases/tag/v1.0.0-rc.1), pré-release de 29/11/2026, criada a partir do commit `e8e21e1` (integração do PR #1). A validação funcional e a auditoria de segurança executadas nesse commit foram aprovadas.
+
+Referência com contagens verificadas: [validação #40](https://github.com/gbvitor/oracle-plsql/actions/runs/46308644693) e [segurança #5](https://github.com/gbvitor/oracle-plsql/actions/runs/46308644670), commit `6946123`, Oracle 21c XE e 26ai Free. Cada banco avaliou 245 unidades SQL (229 automáticas e 16 manuais), sem falhas. Também passaram 30 testes unitários do executor, 58 unitários do oradiag e 17 integrações em cada banco. A segurança registrou zero achados do Gitleaks não excetuados, zero vulnerabilidades reportadas pelo OSV nos manifestos examinados e exceções de licença específicas para três dependências Oracle ([política de segurança](.github/SECURITY.md)).
+
+A contagem não significa execução de toda funcionalidade, porque há guardas de versão. O 19c permanece alvo documental. A evolução e os limites estão no [changelog](CHANGELOG.md) e no [parecer da candidata](.github/PARECER_RELEASE.md).
 
 ## Contribuir e manter
 

@@ -4,11 +4,11 @@ Registro vivo para retomar a evolução do repositório (por pessoa ou agente de
 repetir investigação. Atualizar a cada etapa concluída. Branch original de expansão: `claude/oracle-plsql-repo-architecture-gbb3yv`.
 Branch de estabilização vigente: `review/oracle-plsql-stabilization` — **não fazer merge na `main` sem revisão humana**.
 
-Última atualização: 2026-11-29.
+Última atualização: 2026-11-29 (situação da release corrigida em 2026-12-17).
 
 ## Estado vigente — leia primeiro
 
-A expansão 00–22, o glossário, os índices, os playbooks e o kit estão implementados. Referência funcional e de segurança aprovada: [validação #40](https://github.com/gbvitor/Oracle-PLSQL/actions/runs/46308644693) e [segurança #5](https://github.com/gbvitor/Oracle-PLSQL/actions/runs/46308644670), commit `6946123`: Oracle 21c XE e 26ai Free, 245 unidades por banco (229 automáticas e 16 manuais), zero falhas, 30 testes do executor, 58 unitários do oradiag e 17 integrações por banco. Oradiag 0.7.0, snapshot formato 4. O CI não certifica integridade total nem compatibilidade em 19c. Os registros antigos abaixo são histórico, não tarefas atuais. A release ainda não foi publicada; consulte [changelog](CHANGELOG.md).
+A expansão 00–22, o glossário, os índices, os playbooks e o kit estão implementados. Referência funcional e de segurança aprovada: [validação #40](https://github.com/gbvitor/Oracle-PLSQL/actions/runs/46308644693) e [segurança #5](https://github.com/gbvitor/Oracle-PLSQL/actions/runs/46308644670), commit `6946123`: Oracle 21c XE e 26ai Free, 245 unidades por banco (229 automáticas e 16 manuais), zero falhas, 30 testes do executor, 58 unitários do oradiag e 17 integrações por banco. Oradiag 0.7.0, snapshot formato 4. O CI não certifica integridade total nem compatibilidade em 19c. Os registros antigos abaixo são histórico, não tarefas atuais. Em 29/11/2026, o PR #1 foi integrado (`e8e21e1`), o CI foi aprovado nesse commit e a pré-release `v1.0.0-rc.1` foi publicada; consulte o [changelog](CHANGELOG.md).
 
 ## 1. Diagnóstico da base original (concluído — não refazer)
 
@@ -188,9 +188,9 @@ independente feita (14 arquivos, nenhum erro grave, 13 ajustes aplicados).
 
 ## 6. Próximos passos vigentes
 
-1. Confirmar as workflows do commit documental de parecer; a referência validada anterior é 6946123.
-2. Revisar o parecer em `.github/PARECER_RELEASE.md` e decidir se autoriza a abertura de PR para a main. A aprovação das decisões de segurança não autoriza merge ou publicação.
-3. Conferir tags/releases existentes e aprovar o versionamento proposto. Somente após autorização específica: integrar PR, verificar CI no SHA resultante e criar tag/release de fontes.
+1. ~~Confirmar as workflows do commit documental de parecer.~~ Concluído: validação e segurança aprovadas em `b459c34` e `e8e21e1`.
+2. ~~Revisar o parecer e decidir sobre o PR para a main.~~ Concluído: PR #1 integrado em 29/11/2026.
+3. ~~Criar tag/release de fontes.~~ Concluído: pré-release `v1.0.0-rc.1` em 29/11/2026. Próxima decisão: promover a candidata a `v1.0.0` ou registrar o que falta para isso.
 4. Homologação 19c (AUD-012) depende de instância descartável autorizada. Não utilizar TESTE/PRODUÇÃO empresariais. Não promover compatibilidade documental a teste real. Guardas de versão, casos residuais de isolamento, inicialização integral do Compose e cobertura adicional de metadados permanecem no backlog.
 5. Novas funcionalidades, portal e distribuição PyPI ficam para ciclos posteriores; não são requisitos automaticamente adotados.
 

@@ -2,7 +2,9 @@
 
 Mudanças relevantes do repositório e do oradiag. Os identificadores de versão do oradiag são independentes de tags/releases do repositório.
 
-## Não publicado — candidata à primeira release consolidada
+## v1.0.0-rc.1 — 2026-11-29 (pré-release)
+
+Publicada como pré-release em 29/11/2026, a partir do commit `e8e21e1` (integração do PR #1), com validação e auditoria de segurança aprovadas nesse commit. O texto abaixo preserva o registro da candidata como foi escrito antes da publicação.
 
 Base de expansão: branch original do Claude. Estabilização independente: branch review/oracle-plsql-stabilization. Nenhuma tag ou release foi criada por esta revisão.
 
